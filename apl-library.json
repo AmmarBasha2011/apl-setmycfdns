@@ -1,0 +1,20 @@
+{
+  "name": "setmycfdns",
+  "package": "setmycfdns",
+  "version": "1.0.0",
+  "title": "مكتبة setmycfdns — مكتبة cfdns للغة APL للغة APL",
+  "description": "مكتبة cfdns للغة APL. كلمات عربية للغة APL تلف حزمة cfdns.",
+  "entry": "setmycfdns_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "setmycfdns"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "setmycfdns"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-setmycfdns"
+}
