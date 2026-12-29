@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة setmycfdns للغة APL
 
 مكتبة cfdns للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cfdns`.
